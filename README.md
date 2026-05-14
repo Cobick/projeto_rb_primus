@@ -15,7 +15,7 @@ Landing page institucional desenvolvida para a empresa RB Primus, especializada 
 O botão principal e o botão flutuante direcionam para o WhatsApp da empresa com mensagem automática.
 
 📸 Redes Sociais
-Instagram: @rbprimus
+Instagram: @rbpriimus
 
 📄 Licença
 
